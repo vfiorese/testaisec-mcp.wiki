@@ -13,7 +13,7 @@ TestAIsec checks the security of Model Context Protocol (MCP) servers and websit
 
 - [[Tools]] — the free tools and what they check
 - [[Ethics]] — the white-hat rules we operate by
-- [[Monitoring-Pilot]] — free for the first 10 who join
+- [Monitoring-Pilot](https://github.com/vfiorese/testaisec-mcp/wiki/Monitoring%E2%80%90Pilot) — free for the first 10 who join
 
 ## Contact
 
